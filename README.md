@@ -91,9 +91,9 @@ No meu blog escrevo sobre .NET, arquitetura, Inteligência Artificial, desenvolv
 ### Últimos posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Observabilidade de agentes: logs não contam a história toda](https://lucianareginarocha.com.br/blog/observabilidade-de-agentes-logs-nao-contam-a-historia-toda/)
 - [Correlation ID: encontrando aquela requisição que decidiu passear pelo sistema inteiro](https://lucianareginarocha.com.br/blog/correlation-id-encontrando-aquela-requisicao-que-decidiu-passear-pelo-sistema-inteiro/)
 - [Quanto custa executar 1.000 vezes o mesmo workflow de IA?](https://lucianareginarocha.com.br/blog/quanto-custa-executar-1000-vezes-o-mesmo-workflow-de-ia/)
-- [Serilog e logs estruturados: Console.WriteLine não vai salvar você em produção](https://lucianareginarocha.com.br/blog/serilog-e-logs-estruturados-console-writeline-nao-vai-salvar-voce-em-producao/)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
