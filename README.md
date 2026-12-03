@@ -91,9 +91,9 @@ No meu blog escrevo sobre .NET, arquitetura, Inteligência Artificial, desenvolv
 ### Últimos posts
 
 <!-- BLOG-POST-LIST:START -->
+- [O .NET que comecei usando e o .NET que existe hoje parecem parentes distantes](https://lucianareginarocha.com.br/blog/o-dotnet-que-comecei-usando-e-o-dotnet-que-existe-hoje-parecem-parentes-distantes/)
 - [Observabilidade de agentes: logs não contam a história toda](https://lucianareginarocha.com.br/blog/observabilidade-de-agentes-logs-nao-contam-a-historia-toda/)
 - [Correlation ID: encontrando aquela requisição que decidiu passear pelo sistema inteiro](https://lucianareginarocha.com.br/blog/correlation-id-encontrando-aquela-requisicao-que-decidiu-passear-pelo-sistema-inteiro/)
-- [Quanto custa executar 1.000 vezes o mesmo workflow de IA?](https://lucianareginarocha.com.br/blog/quanto-custa-executar-1000-vezes-o-mesmo-workflow-de-ia/)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
