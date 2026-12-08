@@ -91,9 +91,9 @@ No meu blog escrevo sobre .NET, arquitetura, Inteligência Artificial, desenvolv
 ### Últimos posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Quantas vezes podemos recomeçar sem chamar isso de recomeço?](https://lucianareginarocha.com.br/blog/quantas-vezes-podemos-recomecar-sem-chamar-isso-de-recomeco/)
 - [O mesmo problema, vários modelos: o que muda além da resposta?](https://lucianareginarocha.com.br/blog/o-mesmo-problema-varios-modelos-o-que-muda-alem-da-resposta/)
 - [O .NET que comecei usando e o .NET que existe hoje parecem parentes distantes](https://lucianareginarocha.com.br/blog/o-dotnet-que-comecei-usando-e-o-dotnet-que-existe-hoje-parecem-parentes-distantes/)
-- [Observabilidade de agentes: logs não contam a história toda](https://lucianareginarocha.com.br/blog/observabilidade-de-agentes-logs-nao-contam-a-historia-toda/)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
