@@ -91,9 +91,9 @@ No meu blog escrevo sobre .NET, arquitetura, Inteligência Artificial, desenvolv
 ### Últimos posts
 
 <!-- BLOG-POST-LIST:START -->
+- [O que os animes que assisti este ano me fizeram pensar](https://lucianareginarocha.com.br/blog/o-que-os-animes-que-assisti-este-ano-me-fizeram-pensar/)
 - [De completar texto a executar tarefas: o que realmente mudou na forma como usamos IA este ano](https://lucianareginarocha.com.br/blog/de-completar-texto-a-executar-tarefas-o-que-realmente-mudou-na-forma-como-usamos-ia-este-ano/)
 - [Complexidade acidental vs. complexidade essencial: por que sistemas ficam difíceis por motivos que não têm a ver com o problema](https://lucianareginarocha.com.br/blog/complexidade-acidental-vs-complexidade-essencial/)
-- [Quantas vezes podemos recomeçar sem chamar isso de recomeço?](https://lucianareginarocha.com.br/blog/quantas-vezes-podemos-recomecar-sem-chamar-isso-de-recomeco/)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
