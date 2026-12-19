@@ -91,9 +91,9 @@ No meu blog escrevo sobre .NET, arquitetura, Inteligência Artificial, desenvolv
 ### Últimos posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Skills, Agents, MCP, RAG... precisamos mesmo de tantos nomes?](https://lucianareginarocha.com.br/blog/skills-agents-mcp-rag-precisamos-mesmo-de-tantos-nomes/)
 - [As abstrações que eu adorava e hoje penso duas vezes antes de usar](https://lucianareginarocha.com.br/blog/as-abstracoes-que-eu-adorava-e-hoje-penso-duas-vezes-antes-de-usar/)
 - [O que os animes que assisti este ano me fizeram pensar](https://lucianareginarocha.com.br/blog/o-que-os-animes-que-assisti-este-ano-me-fizeram-pensar/)
-- [De completar texto a executar tarefas: o que realmente mudou na forma como usamos IA este ano](https://lucianareginarocha.com.br/blog/de-completar-texto-a-executar-tarefas-o-que-realmente-mudou-na-forma-como-usamos-ia-este-ano/)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
